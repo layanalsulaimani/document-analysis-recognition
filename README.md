@@ -51,7 +51,7 @@ The OCR settings were chosen on test receipts 0-19 and scored on receipts 20-99.
 | `samples/` | Digit pages composed from MNIST test images |
 | `screenshots/` | Before and after images and a demo recording |
 
-To rerun training or scoring, place the parquet files in `data/downloads/` (see `DATA_SOURCES.txt`).
+Training reads `data/mnist/`. To rerun OCR scoring, download the CORD v2 test parquet file from the Hugging Face page in `DATA_SOURCES.txt` and save it as `data/downloads/cord-test.parquet`.
 
 ## Data credits
 
