@@ -1,8 +1,0 @@
-Datasets used in this project
-
-1. MNIST handwritten digits (MIT licence)
-   https://huggingface.co/datasets/ylecun/mnist
-
-2. CORD v2 receipts (CC BY 4.0), by NAVER CLOVA
-   https://huggingface.co/datasets/naver-clova-ix/cord-v2
-   Park et al., "CORD: A Consolidated Receipt Dataset for Post-OCR Parsing", 2019.
